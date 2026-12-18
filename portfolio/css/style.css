@@ -1,0 +1,303 @@
+/* ===== БАЗА ===== */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    font-size: 16px;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #222;
+    background: #f5f5f5;
+    transition: background 0.2s, color 0.2s;
+}
+
+h1 { font-size: 2.5rem; }
+h2 { font-size: 1.8rem; margin-bottom: 16px; }
+h3 { font-size: 1.3rem; margin-bottom: 8px; }
+p, li, a, label, input, textarea, button {
+    font-size: 1rem;
+}
+
+/* ===== ШАПКА ===== */
+header {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: #fff;
+    text-align: center;
+    padding: 80px 20px 60px;
+}
+
+header nav {
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+    margin-bottom: 32px;
+    flex-wrap: wrap;
+}
+
+header nav a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+header nav a:hover {
+    text-decoration: underline;
+}
+
+header h1 {
+    margin-bottom: 12px;
+}
+
+header p {
+    font-size: 1.1rem;
+    opacity: 0.9;
+}
+
+/* ===== ОСНОВНОЙ КОНТЕНТ ===== */
+main {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+section {
+    background: #fff;
+    border-radius: 12px;
+    padding: 32px;
+    margin-bottom: 24px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+#about {
+    display: flex;
+    gap: 24px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+#about img {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #ddd;
+    flex-shrink: 0;
+}
+
+#skills ul {
+    list-style: disc;
+    padding-left: 20px;
+}
+
+#skills li {
+    margin-bottom: 8px;
+}
+
+article {
+    padding: 16px 0;
+    border-bottom: 1px solid #eee;
+}
+
+article:last-child {
+    border-bottom: none;
+}
+
+article a {
+    color: #667eea;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+article a:hover {
+    text-decoration: underline;
+}
+
+/* ===== ФОРМА ===== */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    max-width: 500px;
+}
+
+form label {
+    font-weight: 600;
+    margin-top: 8px;
+}
+
+form input,
+form textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-family: inherit;
+    width: 100%;
+}
+
+form button {
+    margin-top: 12px;
+    padding: 12px 24px;
+    background: #667eea;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+form button:hover {
+    background: #5a6fd8;
+}
+
+#form-status {
+    margin-top: 12px;
+    font-weight: 600;
+}
+
+/* ===== ПОДВАЛ ===== */
+footer {
+    text-align: center;
+    padding: 24px 20px;
+    color: #666;
+    font-size: 0.9rem;
+}
+
+/* ===== КНОПКА НАВЕРХ ===== */
+#to-top {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    border: none;
+    background: #667eea;
+    color: #fff;
+    font-size: 1.2rem;
+    cursor: pointer;
+    display: none;
+    z-index: 9999;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+
+#to-top:hover {
+    background: #5a6fd8;
+}
+
+/* ===== ПАНЕЛЬ ДОСТУПНОСТИ (не налезает!) ===== */
+#accessibility-bar {
+    position: fixed;
+    top: 10px;
+    right: 10px;
+    display: flex;
+    gap: 6px;
+    z-index: 99999;
+    flex-wrap: nowrap;
+}
+
+#accessibility-bar button {
+    min-width: 40px;
+    height: 36px;
+    padding: 0 10px;
+    cursor: pointer;
+    font-size: 16px;
+    border-radius: 6px;
+    border: 1px solid #888;
+    background: #fff;
+    color: #000;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+#accessibility-bar button:hover {
+    background: #eee;
+}
+
+/* ===== ТЁМНАЯ ТЕМА ===== */
+body.dark-theme {
+    background: #121212;
+    color: #f0f0f0;
+}
+
+body.dark-theme header {
+    background: linear-gradient(135deg, #2a2a4a, #3a2a4a);
+}
+
+body.dark-theme section {
+    background: #1e1e1e;
+    color: #f0f0f0;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.4);
+}
+
+body.dark-theme article {
+    border-bottom-color: #333;
+}
+
+body.dark-theme article a {
+    color: #8ab4f8;
+}
+
+body.dark-theme input,
+body.dark-theme textarea {
+    background: #222;
+    color: #f0f0f0;
+    border-color: #555;
+}
+
+body.dark-theme footer {
+    color: #999;
+}
+
+/* ===== ВЫСОКАЯ КОНТРАСТНОСТЬ (перебивает всё) ===== */
+body.high-contrast {
+    background: #000 !important;
+    color: #fff !important;
+}
+
+body.high-contrast header {
+    background: #000 !important;
+    color: #fff !important;
+}
+
+body.high-contrast section {
+    background: #000 !important;
+    color: #fff !important;
+    box-shadow: none !important;
+    border: 2px solid #fff !important;
+}
+
+body.high-contrast a {
+    color: #ffff00 !important;
+}
+
+body.high-contrast button {
+    background: #fff !important;
+    color: #000 !important;
+    border: 2px solid #fff !important;
+}
+
+body.high-contrast input,
+body.high-contrast textarea {
+    background: #000 !important;
+    color: #fff !important;
+    border: 2px solid #fff !important;
+}
+
+body.high-contrast p,
+body.high-contrast h1,
+body.high-contrast h2,
+body.high-contrast h3,
+body.high-contrast li,
+body.high-contrast label,
+body.high-contrast footer {
+    color: #fff !important;
+}
